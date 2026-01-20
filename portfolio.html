@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shrutika Patil - Computer Science Student</title>
+    <meta name="description" content="Portfolio of Shrutika Patil - Computer Science Student passionate about web development and creating innovative digital solutions.">
+    <meta name="keywords" content="computer science student, web development, portfolio, javascript, html, css">
+    <meta name="author" content="Shrutika Patil">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/main.css?v=20240109-02">
+    <style>
+        /* Inline CSS to force immediate changes */
+        .project-image {
+            height: 280px !important;
+            padding: 1rem !important;
+            background: var(--bg-secondary) !important;
+        }
+        .project-image img {
+            object-fit: cover !important;
+            border-radius: 6px !important;
+        }
+        .projects-grid {
+            gap: 2.5rem !important;
+            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)) !important;
+        }
+    </style>
+</head>
+<body class="dark-theme">
+    <!-- Animated Geometric Background -->
+    <div id="geometric-background"></div>
+    
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">SP</span>
+                <span class="logo-dot"></span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme" onclick="toggleTheme()">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="#contact" class="btn btn-outline">Let's Talk</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-greeting">
+                    <span class="wave">👋</span>
+                    <span>Hello, I'm</span>
+                </div>
+                <h1 class="hero-title">Shrutika Patil</h1>
+                <h2 class="hero-subtitle">
+                    <span class="typing-text" id="typing-text">Computer Science Student</span>
+                    <span class="cursor">|</span>
+                </h2>
+                <p class="hero-description">
+                    I'm a passionate Computer Science student learning to build amazing web applications. 
+                    Currently exploring React, Node.js, Python, and modern web technologies through 
+                    hands-on projects and coursework.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">3rd</span>
+                        <span class="stat-label">Year Student</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">15+</span>
+                        <span class="stat-label">Projects Built</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">8+</span>
+                        <span class="stat-label">Technologies</span>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View My Work</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="/resume.pdf" class="btn btn-secondary" download>
+                        <i class="fas fa-download"></i>
+                        <span>View Resume</span>
+                    </a>
+                </div>
+                <div class="hero-social">
+                    <a href="https://github.com/shrutika-patil76" class="social-link" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/shrutikapatil76" class="social-link" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://www.instagram.com/shrutika________07/" class="social-link" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="mailto:shrutika8846@gmail.com" class="social-link" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-image-container">
+                    <div class="hero-image">
+                        <div class="profile-image">
+                            <img src="images/Me1.jpg" alt="Shrutika Patil" />
+                        </div>
+                        <div class="floating-elements">
+                            <div class="floating-tech react">
+                                <i class="fab fa-react"></i>
+                            </div>
+                            <div class="floating-tech node">
+                                <i class="fab fa-node-js"></i>
+                            </div>
+                            <div class="floating-tech python">
+                                <i class="fab fa-python"></i>
+                            </div>
+                            <div class="floating-tech js">
+                                <i class="fab fa-js-square"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-text">Scroll Down</div>
+            <div class="scroll-arrow">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get to know me</span>
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">
+                    A passionate student on a journey to become a skilled developer
+                </p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="about-intro">
+                        <h3>Learning, building, and growing every day</h3>
+                        <p>
+                            I'm a Computer Science student passionate about web development and software engineering. 
+                            My journey started with curiosity about how websites work, and has grown into a 
+                            love for creating digital solutions through code.
+                        </p>
+                    </div>
+                    <div class="about-details">
+                        <p>
+                            Currently pursuing my degree while building projects with modern technologies like 
+                            React, Node.js, and Python. I enjoy the challenge of turning ideas into functional 
+                            applications and learning new frameworks along the way.
+                        </p>
+                        <p>
+                            When I'm not studying or coding, I'm exploring the latest tech trends, contributing 
+                            to open-source projects, and working on personal projects that help me grow as a developer.
+                        </p>
+                    </div>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-code"></i>
+                            <div>
+                                <h4>Eager Learner</h4>
+                                <p>Constantly learning new technologies and best practices through coursework and projects</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <h4>Team Player</h4>
+                                <p>Collaborative approach to group projects and hackathons</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-lightbulb"></i>
+                            <div>
+                                <h4>Problem Solver</h4>
+                                <p>Love tackling coding challenges and finding creative solutions</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="tech-stack">
+                        <h4>Technologies I'm Learning</h4>
+                        <div class="tech-categories">
+                            <div class="tech-category">
+                                <h5>Frontend</h5>
+                                <div class="tech-items">
+                                    <span class="tech-item">HTML/CSS</span>
+                                    <span class="tech-item">JavaScript</span>
+                                    <span class="tech-item">React</span>
+                                    <span class="tech-item">Tailwind CSS</span>
+                                    <span class="tech-item">Bootstrap</span>
+                                </div>
+                            </div>
+                            <div class="tech-category">
+                                <h5>Backend</h5>
+                                <div class="tech-items">
+                                    <span class="tech-item">Node.js</span>
+                                    <span class="tech-item">Python</span>
+                                    <span class="tech-item">Express</span>
+                                    <span class="tech-item">Flask</span>
+                                    <span class="tech-item">REST APIs</span>
+                                </div>
+                            </div>
+                            <div class="tech-category">
+                                <h5>Database & Tools</h5>
+                                <div class="tech-items">
+                                    <span class="tech-item">MySQL</span>
+                                    <span class="tech-item">MongoDB</span>
+                                    <span class="tech-item">Git</span>
+                                    <span class="tech-item">VS Code</span>
+                                    <span class="tech-item">Canva</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">My Journey</span>
+                <h2 class="section-title">My Learning Journey</h2>
+                <p class="section-subtitle">
+                    Education, internships, and experiences that shaped my development path
+                </p>
+            </div>
+            <div class="timeline" id="timeline">
+                <!-- Timeline items will be loaded by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">My Work</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">
+                    A showcase of my latest work in web development and software engineering
+                </p>
+            </div>
+            
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+                <button class="filter-btn" data-filter="frontend">Frontend</button>
+                <button class="filter-btn" data-filter="backend">Backend</button>
+            </div>
+
+            <div class="projects-grid" id="projects-grid">
+                <!-- Projects will be loaded by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Let's Connect</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">
+                    Ready to bring your ideas to life? Let's discuss your next project
+                </p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-intro">
+                        <h3>Let's work together!</h3>
+                        <p>
+                            I'm always excited to take on new challenges and collaborate on 
+                            innovative projects. Whether you have a specific idea in mind or 
+                            just want to explore possibilities, I'd love to hear from you.
+                        </p>
+                    </div>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="method-info">
+                                <h4>Email</h4>
+                                <span>shrutika8846@gmail.com</span>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="method-info">
+                                <h4>Phone</h4>
+                                <span>8329685511</span>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="method-info">
+                                <h4>Location</h4>
+                                <span>Bibwewadi, Pune</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="availability-status">
+                        <div class="status-indicator available"></div>
+                        <span>Available for new projects</span>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-header">
+                        <h3>Send me a message</h3>
+                        <p>Fill out the form below and I'll get back to you as soon as possible.</p>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="Shrutika Patil" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="abc123@gmail.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Select a subject</option>
+                            <option value="project">New Project</option>
+                            <option value="collaboration">Collaboration</option>
+                            <option value="consultation">Consultation</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="budget">Project Budget (Optional)</label>
+                        <select id="budget" name="budget">
+                            <option value="">Select budget range</option>
+                            <option value="5k-15k">₹5,000 - ₹15,000</option>
+                            <option value="15k-30k">₹15,000 - ₹30,000</option>
+                            <option value="30k-50k">₹30,000 - ₹50,000</option>
+                            <option value="50k-1l">₹50,000 - ₹1,00,000</option>
+                            <option value="1l+">₹1,00,000+</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" placeholder="Tell me about your project..." rows="6" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="footer-logo">
+                        <div class="logo-container">
+                            <span class="logo-text">SP</span>
+                            <span class="logo-dot"></span>
+                        </div>
+                        <h3>Shrutika Patil</h3>
+                    </div>
+                    <p>Computer Science student passionate about web development and creating innovative digital solutions. Always learning and growing.</p>
+                    <div class="footer-social">
+                        <a href="https://github.com/shrutika-patil76" class="social-link" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/shrutikapatil76" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://www.instagram.com/shrutika________07/" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="mailto:shrutika8846@gmail.com" class="social-link" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Navigation</h4>
+                        <a href="#home">Home</a>
+                        <a href="#about">About</a>
+                        <a href="#experience">Experience</a>
+                        <a href="#projects">Projects</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                    <div class="link-group">
+                        <h4>Skills</h4>
+                        <a href="#">Web Development</a>
+                        <a href="#">Frontend Design</a>
+                        <a href="#">Backend Development</a>
+                        <a href="#">Database Design</a>
+                        <a href="#">Problem Solving</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Shrutika Patil. All rights reserved. • Made with ❤️ by Shrutika</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // THEME TOGGLE - SIMPLE AND CLEAN
+        window.toggleTheme = function() {
+            const body = document.body;
+            const icon = document.querySelector('#theme-toggle i');
+            
+            if (body.classList.contains('dark-theme')) {
+                // Switch to light theme
+                body.classList.remove('dark-theme');
+                icon.className = 'fas fa-moon';
+                localStorage.setItem('theme', 'light');
+            } else {
+                // Switch to dark theme
+                body.classList.add('dark-theme');
+                icon.className = 'fas fa-sun';
+                localStorage.setItem('theme', 'dark');
+            }
+        };
+        
+        // Initialize on load
+        window.addEventListener('load', function() {
+            const body = document.body;
+            const icon = document.querySelector('#theme-toggle i');
+            const savedTheme = localStorage.getItem('theme');
+            
+            if (savedTheme === 'light') {
+                body.classList.remove('dark-theme');
+                icon.className = 'fas fa-moon';
+            } else {
+                body.classList.add('dark-theme');
+                icon.className = 'fas fa-sun';
+            }
+        });
+    </script>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

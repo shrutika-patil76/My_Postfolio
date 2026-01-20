@@ -1,0 +1,23 @@
+{
+  "name": "shrutika-portfolio",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Modern vanilla JavaScript portfolio for Computer Science student with professional UI and latest web technologies",
+  "main": "portfolio.html",
+  "scripts": {
+    "start": "start portfolio.html",
+    "serve": "python -m http.server 8000"
+  },
+  "keywords": [
+    "javascript",
+    "portfolio",
+    "student",
+    "computer-science",
+    "web-development",
+    "modern",
+    "responsive",
+    "vanilla-js"
+  ],
+  "author": "Shrutika Patil",
+  "license": "MIT"
+}
