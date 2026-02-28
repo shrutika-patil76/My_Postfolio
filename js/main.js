@@ -7,6 +7,7 @@ import { ProjectFilter } from './modules/projects.js';
 import { Timeline } from './modules/timeline.js';
 import { ContactForm } from './modules/contact.js';
 import { SmoothScroll } from './modules/smoothScroll.js';
+import { CertificationLightbox } from './modules/certifications.js';
 
 // Initialize all modules when DOM is loaded
 document.addEventListener('DOMContentLoaded', () => {
@@ -49,6 +50,12 @@ document.addEventListener('DOMContentLoaded', () => {
     const contactForm = document.getElementById('contact-form');
     if (contactForm) {
         new ContactForm(contactForm);
+    }
+    
+    // Initialize certification lightbox
+    const certModal = document.getElementById('cert-modal');
+    if (certModal) {
+        new CertificationLightbox();
     }
     
     // Add scroll animations

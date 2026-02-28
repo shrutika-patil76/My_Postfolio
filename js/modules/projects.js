@@ -97,24 +97,23 @@ export class ProjectFilter {
         
         this.container.innerHTML = filteredProjects.map(project => `
             <div class="project-card" data-category="${project.category}">
-                <div class="project-image">
-                    <img src="${project.image}" alt="${project.title}" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                    <div class="project-icon-fallback" style="display:none;">
+                <div class="project-header">
+                    <div class="project-icon">
                         <i class="${project.icon}"></i>
                     </div>
+                    <button class="project-bookmark" aria-label="Bookmark project">
+                        <i class="far fa-bookmark"></i>
+                    </button>
                 </div>
                 <div class="project-content">
                     <h3>${project.title}</h3>
                     <p class="project-description">${project.description}</p>
                     <div class="project-tech">
-                        ${project.technologies.map(tech => `<span>${tech}</span>`).join('')}
+                        ${project.technologies.map(tech => `<span class="tech-tag">${tech}</span>`).join('')}
                     </div>
-                    <div class="project-links">
-                        <a href="${project.demo}" class="project-link">
-                            <i class="fas fa-external-link-alt"></i> Live Demo
-                        </a>
-                        <a href="${project.github}" class="project-link">
-                            <i class="fab fa-github"></i> Code
+                    <div class="project-footer">
+                        <a href="${project.github}" class="project-link" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-github"></i> View Repository
                         </a>
                     </div>
                 </div>
